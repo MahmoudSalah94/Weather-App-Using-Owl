@@ -9,7 +9,7 @@ const {
     onMounted
 } = owl;
 
-class QuoteGenerator extends Component {
+class WeatherApp extends Component {
     static template = xml`
         <div class="bg-animation"></div>
 
@@ -314,4 +314,4 @@ class QuoteGenerator extends Component {
     }
 
 }
-mount(QuoteGenerator, document.getElementById("app"));
+mount(WeatherApp, document.getElementById("app"));
